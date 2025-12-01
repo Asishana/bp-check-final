@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("BPCalculator")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+34e72255b031cc3e9807207d53e80f5bd1566be6")]
 [assembly: System.Reflection.AssemblyProductAttribute("BPCalculator")]
 [assembly: System.Reflection.AssemblyTitleAttribute("BPCalculator")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
