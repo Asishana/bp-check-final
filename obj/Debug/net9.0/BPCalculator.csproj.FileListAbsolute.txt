@@ -170,3 +170,4 @@ C:\Users\hp\Desktop\bp-check-final\obj\Debug\net9.0\refint\BPCalculator.dll
 C:\Users\hp\Desktop\bp-check-final\obj\Debug\net9.0\BPCalculator.pdb
 C:\Users\hp\Desktop\bp-check-final\obj\Debug\net9.0\BPCalculator.genruntimeconfig.cache
 C:\Users\hp\Desktop\bp-check-final\obj\Debug\net9.0\ref\BPCalculator.dll
+C:\Users\hp\Desktop\bp-check-final\obj\Debug\net9.0\BPCalculator.sourcelink.json
